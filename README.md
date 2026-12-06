@@ -1,3 +1,7 @@
+# vibecoded
+
+I literally made this because Duolingo going full AI ANS ITS PRICE HIKES ANNOYED ME SO I HAD FREE CLAUDE MAKE THIS TO SHOW WE SHOULDNT BE CHARGES TO LEARN LANGUAGES.
+
 # Hola
 
 A small SwiftUI app for learning Spanish on iPhone and iPad.
